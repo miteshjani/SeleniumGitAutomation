@@ -15,6 +15,8 @@ public class PS1 extends PS{
 		System.out.println(ps2.increment());
 		System.out.println(ps2.decrement());
 		System.out.println(ps2.multiplyThree());
+		System.out.println("PS1");
+		System.out.println("PS2");
 	}
 	
 	
