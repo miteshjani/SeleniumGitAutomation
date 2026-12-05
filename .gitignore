@@ -1,3 +1,4 @@
+<<<<<<< Updated upstream
 # Maven
 target/
 
@@ -32,3 +33,7 @@ screenshots/
 
 # Environment files
 .env
+=======
+/bin/
+/target/
+>>>>>>> Stashed changes

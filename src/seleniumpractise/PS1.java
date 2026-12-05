@@ -17,6 +17,13 @@ public class PS1 extends PS{
 		System.out.println(ps2.multiplyThree());
 		System.out.println("PS1");
 		System.out.println("PS2");
+		
+		System.out.println("PS3");
+		System.out.println("PS3");
+		System.out.println("PS5");
+		System.out.println("PS6");
+		System.out.println("PS7");
+		System.out.println("PS8");
 	}
 	
 	
